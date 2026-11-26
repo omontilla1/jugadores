@@ -25,7 +25,7 @@ if (isset($_SESSION['lista_jugadores'])){
 }
 ?>
 <br/>
-<a href="add_player.php">Añadir jugador</a>
+<a href="add_player.php">Añadir jugador</a> | <a href="reset.php">Borrar lista</a>
 
 </body>
 </html>
